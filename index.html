@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B Designs | Cocinas, clósets y muebles a medida en Guadalajara</title>
+<meta name="description" content="Diseño, fabricación e instalación de cocinas integrales, vestidores y muebles en Guadalajara, Zapopan y Tlajomulco. Pide tu render y cotización sin costo.">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="estilos.css">
+<script defer src="sitio.js"></script>
+</head>
+<body>
+<main>
+<section id="inicio">
+<img id="portada" src="img/isla.webp" alt="Cocina con isla y acabados en madera" fetchpriority="high">
+<header>
+<a href="#inicio"><img src="img/logo.webp" width="90" alt="B Designs"></a>
+<nav id="nav"><a href="#proyectos">Proyectos</a><a href="#nosotros">Nosotros</a><a href="#proceso">Proceso</a><a href="catalogo.pdf" target="_blank">Catálogo 2027 ↗</a></nav>
+<a class="outline" href="#cotizar">Cotizar proyecto ↗</a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menú">☰</button>
+</header>
+<div class="intro">
+<small>Guadalajara, Jalisco</small>
+<h1>Espacios hechos<br><em>a tu medida.</em></h1>
+<p>Diseñamos, fabricamos e instalamos cocinas, clósets y muebles para tu hogar.</p>
+<a class="btn" href="#proyectos">Explorar proyectos <span>↓</span></a>
+</div>
+<div class="slides">
+<div><b id="num">01</b><i></i>03</div>
+<span id="caption" aria-live="polite">Isla iluminada</span>
+<button aria-label="Anterior" id="prev">←</button><button aria-label="Siguiente" id="next">→</button>
+</div>
+</section>
+<section class="wrap" id="proyectos">
+<small>Portafolio</small>
+<h2>Selección de proyectos</h2>
+<div class="tabs"><button aria-pressed="true">Todos</button><button aria-pressed="false">Cocinas</button><button aria-pressed="false">Clósets</button><button aria-pressed="false">Muebles</button></div>
+<div id="galeria"></div>
+<a class="link" href="catalogo.pdf" download>Descargar catálogo 2027 (PDF) ↓</a>
+</section>
+<section id="nosotros" class="split">
+<img loading="lazy" src="img/034.jpg" alt="Detalle de cubierta y cajones de madera">
+<div class="wrap">
+<small>B Designs</small><h2>Del diseño a la instalación</h2>
+<p>En B Designs partimos de cómo usas cada espacio. Si cocinas en familia, planeamos las zonas de trabajo. Si necesitas más lugar en tu clóset, ajustamos repisas, cajones y barras a lo que guardas.</p>
+<p>Trabajamos en todo México, principalmente en Guadalajara, Zapopan y Tlajomulco.</p>
+<div class="stats"><div><strong>+12</strong>años de experiencia</div><div><strong>+200</strong>cocinas fabricadas</div></div>
+</div></section>
+<section id="proceso" class="wrap">
+<small>Cómo trabajamos</small><h2>Tu proyecto paso a paso</h2>
+<div class="steps">
+<article><h3>01 &nbsp; Tu espacio</h3><p>Cuéntanos qué necesitas y comparte fotos, medidas aproximadas o un plano. Podemos coordinar una visita.</p></article>
+<article><h3>02 &nbsp; Diseño y cotización</h3><p>Compara de dos a tres propuestas. Revisamos contigo la distribución, los acabados y el presupuesto. El diseño, el render y la cotización son gratuitos.</p></article>
+<article><h3>03 &nbsp; Fabricación y montaje</h3><p>Acordamos la fecha de instalación. La entrega estimada es de 6 a 9 semanas, con un año de garantía por defectos de fabricación.</p></article>
+</div>
+<details><summary>¿Cómo se realizan los pagos?</summary><p>70% de anticipo, 25% al iniciar la instalación y 5% al terminar. Aceptamos tarjeta en una sola exhibición.</p></details>
+<details><summary>¿Qué materiales puedo elegir?</summary><p>Trabajamos con melamina, MDF y maderas naturales. Para cubiertas ofrecemos granito, cuarzo y piedra tecnológica.</p></details>
+<details><summary>¿Colaboran con arquitectos y constructoras?</summary><p>Sí. Comparte tus planos, ubicación y fechas previstas para revisar el alcance de fabricación e instalación.</p><a class="link" href="https://wa.me/523338006955?text=Me%20interesa%20una%20colaboraci%C3%B3n%20profesional">Hablar sobre una colaboración ↗</a></details>
+</section>
+<section id="cotizar" class="wrap split">
+<div><small>Contacto</small><h2>Cuéntanos qué tienes en mente.</h2>
+<p>Prepara tu solicitud sin costo. Al abrir WhatsApp podrás agregar fotos o planos y enviar el mensaje a Patricio Tinajero.</p>
+<a class="link" href="https://wa.me/523338006955">WhatsApp · 33 3800 6955 ↗</a></div>
+<form id="form">
+<label>Nombre<input name="nombre" required maxlength="70" autocomplete="given-name"></label>
+<label>Tipo de proyecto<select name="tipo"><option>Cocina</option><option>Clóset o vestidor</option><option>Centro de TV</option><option>Otro mueble</option><option>Proyecto integral</option><option>Colaboración profesional</option></select></label>
+<label>Ciudad o municipio<input name="zona" required maxlength="90" placeholder="Ej. Zapopan"></label>
+<label>Presupuesto aproximado (opcional)<input name="monto" placeholder="En pesos mexicanos" maxlength="50"></label>
+<label>Medidas e ideas (opcional)<textarea name="ideas" maxlength="600" rows="3" placeholder="¿Cómo te gustaría aprovechar el espacio?"></textarea></label>
+<button class="btn">Continuar en WhatsApp ↗</button>
+</form></section>
+</main>
+<footer>© B Designs · Guadalajara, Jal. <a href="#inicio">Volver arriba ↑</a></footer>
+<dialog><button id="close" aria-label="Cerrar">×</button><img alt=""><div><span></span><a href="#cotizar">Cotizar algo similar ↗</a></div></dialog>
+</body></html>
