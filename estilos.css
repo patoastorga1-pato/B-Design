@@ -82,3 +82,30 @@ h1{font-size:10.8vw}
 footer{gap:10px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* Horario y directorio de contacto */
+.horario{display:flex;gap:14px;align-items:flex-start;margin:26px 0 12px;line-height:1.6}
+.horario svg{flex:none;margin-top:2px}
+.horario b,.horario svg,.pie svg,.pie h3{color:var(--gold)}
+.horario b{display:block;font-weight:500}
+footer{display:block;padding:0 var(--space)}
+.pie{display:grid;grid-template-columns:1fr 1fr 1.5fr .85fr;gap:3vw;padding:48px 0;align-items:start}
+.pie>div{min-width:0}
+.pie img{display:block;margin-left:-20px;mix-blend-mode:screen}
+.pie h3{font:600 11px Arial;text-transform:uppercase;letter-spacing:.18em;margin:0 0 16px}
+.pie a{display:flex;gap:10px;align-items:center;width:fit-content;max-width:100%;min-height:37px;font-size:14px;overflow-wrap:anywhere}
+.pie p{margin:5px 0 2px;font-size:14px}
+.pie span{opacity:.65}
+.legal{border-top:1px solid #ffffff30;padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:930px){
+ .pie{grid-template-columns:1fr 1.25fr;gap:32px 5vw}
+ .pie>div:nth-child(3){grid-column:2;grid-row:2}
+}
+@media(max-width:560px){
+ .pie{grid-template-columns:1fr 1fr;gap:20px 10px;padding:18px 0 30px}
+ .pie>a,.pie>div:nth-child(3){grid-column:1/-1;grid-row:auto}
+ .pie>div:nth-child(3){order:1;border-top:1px solid #ffffff30;padding-top:24px}
+ .pie img{width:115px;height:auto;margin-left:-16px}
+ .pie a{min-height:44px}
+ .legal{font-size:12px}
+}
