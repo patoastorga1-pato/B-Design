@@ -54,6 +54,7 @@ function mostrar(filtro){
     visor.close()
    }
    visor.showModal()
+   window.dataLayer?.push({event:'ver_proyecto', proyecto:titulo, categoria:grupo})
   }
   $('#galeria').append(boton)
  }
@@ -67,7 +68,9 @@ filtros.forEach(b=>b.onclick=()=>{
 formulario.onsubmit=e=>{
  e.preventDefault()
  const datos=Object.fromEntries(new FormData(formulario))
- const texto=['Hola, soy '+datos.nombre+'. Me interesa cotizar un proyecto con B Designs.',
+ const texto=['Hola, soy '+datos.nombre+'. Me interesa cotizar un proyecto con B Design.',
  'Proyecto: '+datos.tipo,'Ubicación: '+datos.zona,datos.monto&&'Presupuesto (MXN): '+datos.monto,datos.ideas].filter(Boolean).join('\n')
+ window.dataLayer?.push({event:'cotizacion_whatsapp', tipo_proyecto:datos.tipo})
  window.open('https://wa.me/523338006955?text='+encodeURIComponent(texto),'_blank','noopener')
 }
+
